@@ -66,7 +66,7 @@ O que está no pacote é a infraestrutura. A análise de negócio — qual pergu
 
 - E-mail: yohanvallier01@gmail.com
 - WhatsApp: https://wa.me/5521965156704
-- LinkedIn: https://www.linkedin.com/in/yohan-vallier-895a342b7
+- LinkedIn: https://www.linkedin.com/in/yohan-vallier
 - Site: https://yohanvallier.github.io/VALLIERFLUX/
 
 Licença: MIT (`LICENSE`). Histórico em `CHANGELOG.md`. Notas de revisão em `AUDIT_REPORT.md`.
